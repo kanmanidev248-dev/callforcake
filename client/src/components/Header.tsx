@@ -94,11 +94,26 @@ const Header = () => {
     <>
       <div className="top-bar">
         <div className="container top-bar-inner">
-          <p className="top-bar-message">
-            <span className="top-bar-ornament" aria-hidden />
-            <span>{settings?.topBarMessage}</span>
-            <span className="top-bar-ornament" aria-hidden />
-          </p>
+          {/* Announcement scrolls right-to-left in a seamless loop: two identical
+              halves, the track slides by exactly one half. Screen readers get
+              the message once, from the sr-only copy. */}
+          <div className="top-bar-marquee">
+            <p className="sr-only">{settings?.topBarMessage}</p>
+            {settings?.topBarMessage && (
+              <div className="top-bar-track" aria-hidden="true">
+                {[0, 1].map((half) => (
+                  <div className="top-bar-group" key={half}>
+                    {[0, 1].map((i) => (
+                      <span className="top-bar-item" key={i}>
+                        <span>{settings.topBarMessage}</span>
+                        <span className="top-bar-ornament" />
+                      </span>
+                    ))}
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
           <div className="top-bar-social">
             {settings?.facebook && (
               <a href={settings.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook">
