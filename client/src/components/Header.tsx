@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, FormEvent } from 'react';
 import { Link, NavLink, useLocation, useNavigate } from 'react-router-dom';
-import { Search, ShoppingBag, User, X, Menu, Instagram, Facebook } from 'lucide-react';
+import { Search, ShoppingBag, User, X, Menu, Instagram, Facebook, House, CakeSlice } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 import { useSettings } from '../context/SettingsContext';
 import { assetUrl } from '../services/api';
@@ -191,7 +191,7 @@ const Header = () => {
           )}
         </div>
 
-        <nav className={`mobile-nav${mobileOpen ? ' open' : ''}`} aria-label="Mobile menu">
+        <nav id="mobile-menu" className={`mobile-nav${mobileOpen ? ' open' : ''}`} aria-label="Mobile menu">
           <ul>
             {MENU.map((m) => (
               <li key={m.to}>
@@ -207,6 +207,39 @@ const Header = () => {
         </nav>
       </header>
       <div className="header-spacer" aria-hidden />
+
+      {/* Phones: app-style tab bar fixed to the bottom of the screen */}
+      <nav className="tab-bar" aria-label="Quick navigation">
+        <NavLink to="/" end className="tab-bar-item">
+          <House size={22} strokeWidth={1.7} aria-hidden />
+          <span>Home</span>
+        </NavLink>
+        <NavLink to="/shop-cakes" className="tab-bar-item">
+          <CakeSlice size={22} strokeWidth={1.7} aria-hidden />
+          <span>Shop</span>
+        </NavLink>
+        <NavLink to="/cart" className="tab-bar-item" aria-label={`Cart, ${count} items`}>
+          <span className="tab-bar-icon">
+            <ShoppingBag size={22} strokeWidth={1.7} aria-hidden />
+            {count > 0 && <span className="tab-bar-badge">{count > 99 ? '99+' : count}</span>}
+          </span>
+          <span>Cart</span>
+        </NavLink>
+        <NavLink to="/my-account" className="tab-bar-item">
+          <User size={22} strokeWidth={1.7} aria-hidden />
+          <span>Account</span>
+        </NavLink>
+        <button
+          type="button"
+          className={`tab-bar-item${mobileOpen ? ' active' : ''}`}
+          onClick={() => setMobileOpen((o) => !o)}
+          aria-expanded={mobileOpen}
+          aria-controls="mobile-menu"
+        >
+          {mobileOpen ? <X size={22} strokeWidth={1.7} aria-hidden /> : <Menu size={22} strokeWidth={1.7} aria-hidden />}
+          <span>Menu</span>
+        </button>
+      </nav>
     </>
   );
 };
