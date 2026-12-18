@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react';
-import { useParams, useSearchParams, Link } from 'react-router-dom';
+import { useParams, useSearchParams, useNavigate, Link } from 'react-router-dom';
 import api from '../services/api';
 import type { Product, Category } from '../types';
 import { ProductGrid, ProductGridSkeleton } from '../components/ProductCard';
 import { Separator } from '../components/SectionTitle';
 import { useSettings } from '../context/SettingsContext';
 import { usePageTitle } from '../utils/usePageTitle';
+import RadioSelect from '../components/RadioSelect';
 
 const SORT_OPTIONS = [
   { value: '', label: 'Default' },
@@ -19,6 +20,7 @@ const PER_PAGE = 12;
 const ShopPage = () => {
   const { slug } = useParams();
   const [params, setParams] = useSearchParams();
+  const navigate = useNavigate();
   const { categories } = useSettings();
   const [products, setProducts] = useState<Product[] | null>(null);
   const [total, setTotal] = useState(0);
@@ -119,6 +121,26 @@ const ShopPage = () => {
               {c.count != null && <span className="cat-pill-count">{c.count}</span>}
             </Link>
           ))}
+        </div>
+
+        {/* Phones: category and sort as two dropdowns instead of pill rows */}
+        <div className="shop-filters-mobile">
+          <div className="shop-filter">
+            <span className="shop-filter-label">Category</span>
+            <RadioSelect
+              ariaLabel="Cake category"
+              value={slug || ''}
+              onChange={(v) => navigate(v ? `/product-category/${v}` : '/shop-cakes')}
+              options={[
+                { value: '', label: 'All Cakes' },
+                ...categories.map((c) => ({ value: c.slug, label: c.count != null ? `${c.name} (${c.count})` : c.name })),
+              ]}
+            />
+          </div>
+          <div className="shop-filter">
+            <span className="shop-filter-label">Sort by</span>
+            <RadioSelect ariaLabel="Sort cakes" value={sort} onChange={(v) => setParam('orderby', v)} options={SORT_OPTIONS} />
+          </div>
         </div>
 
         <div className="shop-toolbar">

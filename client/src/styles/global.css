@@ -1636,6 +1636,9 @@ p {
   position: relative;
   width: 100%;
 }
+.shop-filters-mobile {
+  display: none;
+}
 .radio-select-trigger {
   width: 100%;
   display: flex;
@@ -3736,29 +3739,37 @@ p {
     display: none;
   }
 
+  /* Phones: the copy sits on the photo. The slide fills the whole hero,
+     cropped around the cake (right side of the artwork), and a cream fade
+     rising from the bottom keeps the text readable over it. The hero grows
+     if the copy needs more room (e.g. a larger system text size). */
   .hero-bleed {
     display: flex;
     flex-direction: column;
+    justify-content: flex-end;
     aspect-ratio: auto;
-    min-height: 0;
+    min-height: clamp(540px, 132vw, 620px);
     max-height: none;
   }
-  .hero-slides-layer {
-    position: relative;
-    aspect-ratio: 16 / 9;
-    width: 100%;
-  }
   .hero-slide img {
-    object-position: 80% center;
+    object-position: 90% center;
   }
   .hero-feather,
   .hero-curve {
     display: none;
   }
+  /* the fade belongs to the text block, so it always starts just above the
+     copy however tall the copy gets */
   .hero-inner {
     height: auto;
-    padding: 20px 16px 14px;
-    background: var(--soft);
+    padding: 80px 16px 18px;
+    background: linear-gradient(
+      to top,
+      rgba(255, 248, 250, 0.96) 0%,
+      rgba(255, 248, 250, 0.9) calc(100% - 80px),
+      rgba(255, 248, 250, 0.5) calc(100% - 40px),
+      rgba(255, 248, 250, 0) 100%
+    );
   }
   .hero-editorial {
     max-width: none;
@@ -3772,9 +3783,7 @@ p {
   .hero-bullets {
     position: static;
     transform: none;
-    justify-content: center;
-    padding: 0 0 18px;
-    background: var(--soft);
+    margin-top: 6px;
   }
   .auth-card {
     padding: 24px 18px;
@@ -4157,54 +4166,79 @@ html {
     margin: 12px 0 0;
   }
 
-  /* Category and sort pills: one swipeable row each instead of uneven
-     wrapped rows; the row runs to the screen edges */
+  /* Shop: category + sort become two dropdowns (.shop-filters-mobile);
+     the pill rows stay for tablet and desktop */
   .shop-categories,
   .sort-radios {
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    overflow-x: auto;
-    margin-left: -16px;
-    margin-right: -16px;
-    padding-left: 16px;
-    padding-right: 16px;
-    scrollbar-width: none;
-    scroll-padding-left: 16px;
-    scroll-snap-type: x proximity;
-  }
-  .shop-categories::-webkit-scrollbar,
-  .sort-radios::-webkit-scrollbar {
     display: none;
   }
-  .shop-categories {
-    padding-top: 4px;
-    padding-bottom: 20px;
+  .shop-filters-mobile {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 22px;
+    padding-bottom: 22px;
+    border-bottom: 1px solid rgba(239, 115, 152, 0.22);
+  }
+  .shop-filter {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .shop-filter-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .shop-filter .radio-select-trigger {
+    min-height: 46px;
+    padding: 10px 12px;
+    border-color: rgba(239, 115, 152, 0.35);
+    border-radius: 999px;
+    background: var(--soft);
+    font-size: 13px;
+    font-weight: 500;
+  }
+  .shop-filter .radio-select-trigger > span:first-child {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  /* open menu fits its options on one line; the right-hand dropdown's
+     menu opens leftwards so it stays on screen */
+  .shop-filter .radio-select-menu {
+    right: auto;
+    width: max-content;
+    min-width: 100%;
+    max-width: calc(100vw - 32px);
+  }
+  .shop-filter:last-child .radio-select-menu {
+    left: auto;
+    right: 0;
+  }
+  .shop-filter .radio-select-option {
+    white-space: nowrap;
+  }
+  .shop-toolbar {
     margin-bottom: 24px;
   }
-  .sort-radios {
-    flex: 0 0 calc(100% + 32px);
-    min-width: 0;
-    padding-top: 4px;
-    padding-bottom: 4px;
+
+  /* Footer: brand on top, "We are open" and "Quick Links" side by side,
+     "Inform Links" full width below */
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 20px;
   }
-  .shop-categories a,
-  .sort-radios > * {
-    flex: none;
-    white-space: nowrap;
-    scroll-snap-align: start;
+  .footer-brand-col,
+  .footer-grid > .footer-col:last-child {
+    grid-column: 1 / -1;
   }
-  /* keeps the row's end padding when scrolled fully right */
-  .shop-categories::after,
-  .sort-radios::after {
-    content: '';
-    flex: none;
-    width: 12px;
-  }
-  /* fade at the right edge hints that the row scrolls */
-  .shop-categories,
-  .sort-radios {
-    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
-    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+  .footer-title {
+    font-size: 15px;
   }
 
   /* Product cards: badge fits the image; the action label stays on one
@@ -4241,5 +4275,8 @@ html {
   }
   .cart-form {
     padding: 18px;
+  }
+  .shop-filters-mobile {
+    grid-template-columns: 1fr;
   }
 }
