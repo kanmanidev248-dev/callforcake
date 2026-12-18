@@ -203,25 +203,28 @@ const ProductPage = () => {
                 </div>
               </div>
             ))}
-            {isVariable && Object.values(selected).some(Boolean) && (
-              <button type="button" className="reset-variations" onClick={() => setSelected({})} aria-label="Clear selection" title="Clear selection">
-                <X size={16} strokeWidth={2} aria-hidden />
-              </button>
-            )}
             {isVariable && allChosen && !variation && <p className="variation-unavailable">Sorry, this product is unavailable. Please choose a different combination.</p>}
             {variation && !variation.inStock && <p className="variation-unavailable">Out of stock</p>}
 
-            <div className="add-to-cart-row">
-              <QuantityInput value={qty} onChange={setQty} label={`${product.name} quantity`} />
-              <button type="submit" className={`btn${canAdd ? '' : ' disabled'}`} aria-disabled={!canAdd}>
+            {/* row 1: quantity with the clear (✕) button beside it; row 2: the two actions */}
+            <div className="purchase-actions">
+              <div className="qty-line">
+                <QuantityInput value={qty} onChange={setQty} label={`${product.name} quantity`} />
+                {isVariable && Object.values(selected).some(Boolean) && (
+                  <button type="button" className="reset-variations" onClick={() => setSelected({})} aria-label="Clear selection" title="Clear selection">
+                    <X size={16} strokeWidth={2} aria-hidden />
+                  </button>
+                )}
+              </div>
+              <button type="submit" className={`btn add-to-cart${canAdd ? '' : ' disabled'}`} aria-disabled={!canAdd}>
                 <ShoppingBag size={16} strokeWidth={1.9} aria-hidden />
                 <span>Add to cart</span>
               </button>
+              <button type="button" className="btn btn-outline buy-now" onClick={() => addToCart(true)} aria-disabled={!canAdd}>
+                <Zap size={16} strokeWidth={1.9} aria-hidden />
+                <span>Buy now</span>
+              </button>
             </div>
-            <button type="button" className="btn btn-outline buy-now" onClick={() => addToCart(true)} aria-disabled={!canAdd}>
-              <Zap size={16} strokeWidth={1.9} aria-hidden />
-              <span>Buy now</span>
-            </button>
           </form>
 
           <div className="product-trust-strip">

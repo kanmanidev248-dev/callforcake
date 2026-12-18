@@ -1970,14 +1970,15 @@ p {
   text-decoration: line-through;
   cursor: not-allowed;
 }
-/* "Clear selection": a round ✕ under the swatches */
+/* "Clear selection": a round ✕ beside the quantity box */
 .reset-variations {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   width: 34px;
   height: 34px;
-  margin: -6px 0 10px 144px;
+  flex: none;
+  margin: 0;
   padding: 0;
   border: 1px solid rgba(239, 115, 152, 0.45);
   border-radius: 50%;
@@ -1997,15 +1998,32 @@ p {
   color: var(--error);
   font-size: 14px;
 }
-.add-to-cart-row {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 14px;
+/* Purchase area: quantity (+ ✕) on the first row, Add to cart and Buy now
+   side by side on the second */
+.purchase-actions {
+  display: grid;
+  grid-template-columns: repeat(2, max-content);
+  grid-template-areas:
+    'qty qty'
+    'add buy';
+  align-items: stretch;
+  gap: 16px 12px;
   margin-top: 10px;
 }
-.buy-now {
-  margin-top: 16px;
+.qty-line {
+  grid-area: qty;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.purchase-actions > .btn {
+  margin: 0;
+}
+.purchase-actions > .add-to-cart {
+  grid-area: add;
+}
+.purchase-actions > .buy-now {
+  grid-area: buy;
 }
 .quantity {
   display: inline-flex;
@@ -3956,15 +3974,6 @@ p {
     grid-template-columns: 1fr;
     gap: 8px;
   }
-  .reset-variations {
-    margin-left: 0;
-  }
-  .add-to-cart-row .btn {
-    flex: 1;
-  }
-  .buy-now {
-    width: 100%;
-  }
 
   /* Cart table → stacked cards */
   .cart-table thead {
@@ -4182,31 +4191,23 @@ html {
     letter-spacing: 0.12em;
   }
 
-  /* Product purchase box: quantity + Add to cart on one row at equal
-     height, Buy now exactly as wide as that row */
-  .add-to-cart-row {
-    flex-wrap: nowrap;
-    align-items: stretch;
-    gap: 10px;
+  /* Product purchase box: the two buttons split the row equally at the
+     same height; a label that can't fit wraps inside its button */
+  .purchase-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 10px;
   }
-  .add-to-cart-row .quantity {
-    flex: none;
+  .qty-line .quantity {
     height: 48px;
   }
-  .add-to-cart-row .btn {
-    flex: 1 1 auto;
+  .purchase-actions > .btn {
     min-width: 0;
     min-height: 48px;
-    margin: 0;
-    padding-left: 12px;
-    padding-right: 12px;
+    gap: 6px;
+    padding-left: 10px;
+    padding-right: 10px;
+    letter-spacing: 0.1em;
     white-space: normal;
-  }
-  .buy-now {
-    display: flex;
-    width: 100%;
-    min-height: 48px;
-    margin: 12px 0 0;
   }
 
   /* Shop: category + sort become two dropdowns (.shop-filters-mobile);
@@ -4302,17 +4303,12 @@ html {
 }
 /* Smallest phones (320–374px) */
 @media (max-width: 374px) {
-  .add-to-cart-row .quantity button {
-    width: 32px;
-  }
-  .add-to-cart-row .quantity input {
-    width: 36px;
-  }
-  .add-to-cart-row .btn {
-    gap: 6px;
-    padding-left: 8px;
-    padding-right: 8px;
-    letter-spacing: 0.06em;
+  .purchase-actions > .btn {
+    gap: 5px;
+    padding-left: 6px;
+    padding-right: 6px;
+    font-size: 11px;
+    letter-spacing: 0.05em;
   }
   .product-card-badge {
     max-width: calc(100% - 4px);
@@ -4422,12 +4418,43 @@ html {
   }
 }
 
-/* About page on phones: body copy justified, starting flush left */
+/* About page on phones: body copy justified, each paragraph opening with a
+   tab-style first-line indent */
 @media (max-width: 767px) {
   .about-text .rich-text p {
+    text-indent: 2em;
     text-align: justify;
     text-align-last: start;
     -webkit-hyphens: auto;
     hyphens: auto;
+  }
+}
+
+/* Phones up to 399px (iPhone mini/SE, most 360–393px Androids): tighter
+   purchase buttons so "Add to cart" stays on one line beside "Buy now" */
+@media (min-width: 375px) and (max-width: 399px) {
+  .purchase-actions > .btn {
+    gap: 5px;
+    padding-left: 6px;
+    padding-right: 6px;
+    letter-spacing: 0.06em;
+  }
+}
+
+/* Tablets: the product summary column is phone-narrow (≈290–410px), so the
+   two purchase buttons split it equally like on phones */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .purchase-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 10px;
+  }
+  .purchase-actions > .btn {
+    min-width: 0;
+    min-height: 48px;
+    gap: 5px;
+    padding-left: 6px;
+    padding-right: 6px;
+    letter-spacing: 0.06em;
+    white-space: normal;
   }
 }
