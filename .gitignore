@@ -1,0 +1,21 @@
+node_modules/
+dist/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+
+# Embedded development database
+server/.mongo-data/
+
+# Images uploaded through the admin. The seeded product, slider and about-page
+# images are kept, because a fresh install needs them.
+server/uploads/**
+!server/uploads/products/
+!server/uploads/site/
+!server/uploads/products/*.webp
+!server/uploads/site/*.webp
+
+npm-debug.log*
+.DS_Store
+Thumbs.db

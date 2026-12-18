@@ -1,0 +1,3493 @@
+[
+  {
+    "name": "Tea Cake",
+    "slug": "tea-cake",
+    "shortDescription": "Our round Tea Cake is available in 500 g and 1 kg, with or without icing. Order online in Coimbatore for Christmas and New Year.",
+    "description": "",
+    "images": [
+      {
+        "url": "/uploads/products/tea-cake.webp",
+        "thumb": "/uploads/products/tea-cake-thumb.webp",
+        "alt": "Round golden tea cake and a wedge on a cream plate"
+      }
+    ],
+    "categories": [
+      "christmas-cakes"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Icing",
+        "options": [
+          "Without icing",
+          "With icing"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Icing": "With icing"
+        },
+        "price": 300,
+        "regularPrice": 300,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Icing": "With icing"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Icing": "Without icing"
+        },
+        "price": 250,
+        "regularPrice": 250,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Icing": "Without icing"
+        },
+        "price": 500,
+        "regularPrice": 500,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 38,
+    "totalSales": 77,
+    "createdAt": "2026-12-17T06:26:10.077Z",
+    "status": "published",
+    "wcId": 6169,
+    "featuredOrder": null
+  },
+  {
+    "name": "Plum Cake",
+    "slug": "plum-cake",
+    "shortDescription": "Order Plum Cake in Coimbatore for Christmas and New Year. Choose 500 g or 1 kg, with or without icing.",
+    "description": "",
+    "images": [
+      {
+        "url": "/uploads/products/plum-cake.webp",
+        "thumb": "/uploads/products/plum-cake-thumb.webp",
+        "alt": "Round plum cake with a slice on a cream plate"
+      }
+    ],
+    "categories": [
+      "christmas-cakes"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Icing",
+        "options": [
+          "Without icing",
+          "With icing"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Icing": "With icing"
+        },
+        "price": 500,
+        "regularPrice": 500,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Icing": "With icing"
+        },
+        "price": 1000,
+        "regularPrice": 1000,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Icing": "Without icing"
+        },
+        "price": 450,
+        "regularPrice": 450,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Icing": "Without icing"
+        },
+        "price": 900,
+        "regularPrice": 900,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 29,
+    "totalSales": 126,
+    "createdAt": "2026-12-17T06:25:10.077Z",
+    "status": "published",
+    "wcId": 6166,
+    "featuredOrder": null
+  },
+  {
+    "name": "Raspberry Whiteforest",
+    "slug": "raspberry-whiteforest",
+    "shortDescription": "Raspberry White Forest cake features light vanilla sponge layers filled with creamy raspberry frosting, topped with whipped cream, fresh raspberries, and white chocolate shavings for a delightful, fruity treat.",
+    "description": "<p>Raspberry White Forest cake features light vanilla sponge layers filled with creamy raspberry frosting, topped with whipped cream, fresh raspberries, and white chocolate shavings for a delightful, fruity treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/raspberry-whiteforest.webp",
+        "thumb": "/uploads/products/raspberry-whiteforest-thumb.webp",
+        "alt": "Raspberry Whiteforest"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 32,
+    "totalSales": 245,
+    "createdAt": "2026-12-17T06:24:10.077Z",
+    "status": "published",
+    "wcId": 4758,
+    "featuredOrder": null
+  },
+  {
+    "name": "Choco Orange",
+    "slug": "choco-orange",
+    "shortDescription": "Choco Orange cake features moist chocolate layers infused with zesty orange flavor, filled with creamy orange frosting, and topped with chocolate ganache and candied orange slices for a delightful citrus twist.",
+    "description": "<p>Choco Orange cake features moist chocolate layers infused with zesty orange flavor, filled with creamy orange frosting, and topped with chocolate ganache and candied orange slices for a delightful citrus twist.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/choco-orange.webp",
+        "thumb": "/uploads/products/choco-orange-thumb.webp",
+        "alt": "Choco Orange"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 12,
+    "totalSales": 217,
+    "createdAt": "2026-12-17T06:23:10.077Z",
+    "status": "published",
+    "wcId": 4752,
+    "featuredOrder": null
+  },
+  {
+    "name": "Kitkat Cake",
+    "slug": "kitkat-cake",
+    "shortDescription": "KitKat cake features rich chocolate layers filled with creamy frosting, surrounded by crispy KitKat bars, and topped with chocolate ganache and more KitKat pieces for a fun, indulgent treat.",
+    "description": "<p>KitKat cake features rich chocolate layers filled with creamy frosting, surrounded by crispy KitKat bars, and topped with chocolate ganache and more KitKat pieces for a fun, indulgent treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/kitkat-cake.webp",
+        "thumb": "/uploads/products/kitkat-cake-thumb.webp",
+        "alt": "Kitkat Cake"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1150,
+        "regularPrice": 1150,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 2200,
+        "regularPrice": 2200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 2300,
+        "regularPrice": 2300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 19,
+    "totalSales": 210,
+    "createdAt": "2026-12-17T06:22:10.077Z",
+    "status": "published",
+    "wcId": 4745,
+    "featuredOrder": null
+  },
+  {
+    "name": "Oreo Cake",
+    "slug": "oreo-cake",
+    "shortDescription": "Oreo cake features moist chocolate layers filled with creamy Oreo frosting, topped with crushed Oreo cookies and drizzled with chocolate ganache for a delightful, cookie-inspired dessert.",
+    "description": "<p>Oreo cake features moist chocolate layers filled with creamy Oreo frosting, topped with crushed Oreo cookies and drizzled with chocolate ganache for a delightful, cookie-inspired dessert.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/oreo-cake.webp",
+        "thumb": "/uploads/products/oreo-cake-thumb.webp",
+        "alt": "Oreo Cake"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 750,
+        "regularPrice": 750,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 800,
+        "regularPrice": 800,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1400,
+        "regularPrice": 1400,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1500,
+        "regularPrice": 1500,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 25,
+    "totalSales": 182,
+    "createdAt": "2026-12-17T06:21:10.077Z",
+    "status": "published",
+    "wcId": 4738,
+    "featuredOrder": null
+  },
+  {
+    "name": "Vancho",
+    "slug": "vancho",
+    "shortDescription": "Vancho cake combines layers of fluffy vanilla sponge with rich chocolate filling, topped with smooth chocolate ganache and decorated with vanilla cream swirls and chocolate shavings for a delightful treat.",
+    "description": "<p>Vancho cake combines layers of fluffy vanilla sponge with rich chocolate filling, topped with smooth chocolate ganache and decorated with vanilla cream swirls and chocolate shavings for a delightful treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/vancho.webp",
+        "thumb": "/uploads/products/vancho-thumb.webp",
+        "alt": "Vancho"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 850,
+        "regularPrice": 850,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 900,
+        "regularPrice": 900,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1600,
+        "regularPrice": 1600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1700,
+        "regularPrice": 1700,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 40,
+    "totalSales": 175,
+    "createdAt": "2026-12-17T06:20:10.077Z",
+    "status": "published",
+    "wcId": 4730,
+    "featuredOrder": null
+  },
+  {
+    "name": "Rosemilk",
+    "slug": "rosemilk",
+    "shortDescription": "Rosemilk cake features soft sponge layers infused with delicate rose flavor, filled with creamy rose frosting, and topped with rose petals and a hint of cardamom for a fragrant, delightful treat.",
+    "description": "<p>Rosemilk cake features soft sponge layers infused with delicate rose flavor, filled with creamy rose frosting, and topped with rose petals and a hint of cardamom for a fragrant, delightful treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/rosemilk.webp",
+        "thumb": "/uploads/products/rosemilk-thumb.webp",
+        "alt": "Rosemilk"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 750,
+        "regularPrice": 750,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 800,
+        "regularPrice": 800,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1400,
+        "regularPrice": 1400,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1500,
+        "regularPrice": 1500,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 34,
+    "totalSales": 273,
+    "createdAt": "2026-12-17T06:19:10.077Z",
+    "status": "published",
+    "wcId": 4723,
+    "featuredOrder": null
+  },
+  {
+    "name": "Ultimate Ko",
+    "slug": "ultimate-ko",
+    "shortDescription": "Ultimate KO cake features rich chocolate layers filled with decadent chocolate mousse, topped with smooth chocolate ganache, and adorned with chocolate shavings and a hint of espresso for an indulgent treat.",
+    "description": "<p>Ultimate KO cake features rich chocolate layers filled with decadent chocolate mousse, topped with smooth chocolate ganache, and adorned with chocolate shavings and a hint of espresso for an indulgent treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/ultimate-ko.webp",
+        "thumb": "/uploads/products/ultimate-ko-thumb.webp",
+        "alt": "Ultimate Ko"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 39,
+    "totalSales": 70,
+    "createdAt": "2026-12-17T06:18:10.077Z",
+    "status": "published",
+    "wcId": 4713,
+    "featuredOrder": null
+  },
+  {
+    "name": "Watermelon",
+    "slug": "watermelon",
+    "shortDescription": "Watermelon cake features soft, moist sponge layers infused with refreshing watermelon flavor, filled with creamy frosting, and topped with vibrant watermelon slices and a light glaze for a summery treat.",
+    "description": "<p>Watermelon cake features soft, moist sponge layers infused with refreshing watermelon flavor, filled with creamy frosting, and topped with vibrant watermelon slices and a light glaze for a summery treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/watermelon.webp",
+        "thumb": "/uploads/products/watermelon-thumb.webp",
+        "alt": "Watermelon"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 550,
+        "regularPrice": 550,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1000,
+        "regularPrice": 1000,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 42,
+    "totalSales": 63,
+    "createdAt": "2026-12-17T06:17:10.077Z",
+    "status": "published",
+    "wcId": 4706,
+    "featuredOrder": null
+  },
+  {
+    "name": "Marvellous Mango",
+    "slug": "marvellous-mango",
+    "shortDescription": "Marvellous Mango cake features moist layers infused with fresh mango flavor, filled with creamy mango frosting, and topped with mango slices and a mango glaze for a tropical, fruity delight.",
+    "description": "<p>Marvellous Mango cake features moist layers infused with fresh mango flavor, filled with creamy mango frosting, and topped with mango slices and a mango glaze for a tropical, fruity delight.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/marvellous-mango.webp",
+        "thumb": "/uploads/products/marvellous-mango-thumb.webp",
+        "alt": "Marvellous Mango"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 22,
+    "totalSales": 56,
+    "createdAt": "2026-12-17T06:16:10.077Z",
+    "status": "published",
+    "wcId": 4697,
+    "featuredOrder": null
+  },
+  {
+    "name": "Choco Vanilla",
+    "slug": "choco-vanilla",
+    "shortDescription": "Choco Vanilla cake features alternating layers of rich chocolate and fluffy vanilla sponge, filled with creamy frosting and topped with chocolate ganache for a delightful blend of flavors.",
+    "description": "<p>Choco Vanilla cake features alternating layers of rich chocolate and fluffy vanilla sponge, filled with creamy frosting and topped with chocolate ganache for a delightful blend of flavors.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/choco-vanilla.webp",
+        "thumb": "/uploads/products/choco-vanilla-thumb.webp",
+        "alt": "Choco Vanilla"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 13,
+    "totalSales": 119,
+    "createdAt": "2026-12-17T06:15:10.077Z",
+    "status": "published",
+    "wcId": 4689,
+    "featuredOrder": null
+  },
+  {
+    "name": "Rainbow",
+    "slug": "rainbow",
+    "shortDescription": "Rainbow cake features vibrant layers of colored sponge, each filled with creamy frosting, and topped with a smooth white frosting and colorful sprinkles, creating a joyful and festive treat.",
+    "description": "<p>Rainbow cake features vibrant layers of colored sponge, each filled with creamy frosting, and topped with a smooth white frosting and colorful sprinkles, creating a joyful and festive treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/rainbow.webp",
+        "thumb": "/uploads/products/rainbow-thumb.webp",
+        "alt": "Rainbow"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 30,
+    "totalSales": 49,
+    "createdAt": "2026-12-17T06:14:10.077Z",
+    "status": "published",
+    "wcId": 4681,
+    "featuredOrder": null
+  },
+  {
+    "name": "Choco Berry",
+    "slug": "choco-berry",
+    "shortDescription": "Choco Berry cake features rich chocolate layers filled with a luscious berry cream, topped with chocolate ganache and decorated with fresh berries for a delightful mix of flavors.",
+    "description": "<p>Choco Berry cake features rich chocolate layers filled with a luscious berry cream, topped with chocolate ganache and decorated with fresh berries for a delightful mix of flavors.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/choco-berry.webp",
+        "thumb": "/uploads/products/choco-berry-thumb.webp",
+        "alt": "Choco Berry"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 750,
+        "regularPrice": 750,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 800,
+        "regularPrice": 800,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1400,
+        "regularPrice": 1400,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1500,
+        "regularPrice": 1500,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 10,
+    "totalSales": 42,
+    "createdAt": "2026-12-17T06:13:10.077Z",
+    "status": "published",
+    "wcId": 4676,
+    "featuredOrder": null
+  },
+  {
+    "name": "Litchi",
+    "slug": "litchi",
+    "shortDescription": "Litchi cake features light, fluffy sponge layers infused with fresh litchi flavor, filled with creamy litchi frosting, and topped with litchi slices and delicate decorations for a tropical treat.",
+    "description": "<p>Litchi cake features light, fluffy sponge layers infused with fresh litchi flavor, filled with creamy litchi frosting, and topped with litchi slices and delicate decorations for a tropical treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/litchi.webp",
+        "thumb": "/uploads/products/litchi-thumb.webp",
+        "alt": "Litchi"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 480,
+        "regularPrice": 480,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 530,
+        "regularPrice": 530,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 900,
+        "regularPrice": 900,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1000,
+        "regularPrice": 1000,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 20,
+    "totalSales": 35,
+    "createdAt": "2026-12-17T06:12:10.077Z",
+    "status": "published",
+    "wcId": 4671,
+    "featuredOrder": null
+  },
+  {
+    "name": "Italian Gateaux",
+    "slug": "italian-gateaux",
+    "shortDescription": "Italian Gateaux is a rich dessert featuring layers of moist sponge cake soaked in coffee, filled with creamy mascarpone frosting, and adorned with chocolate shavings and nuts for a delightful finish.",
+    "description": "<p>Italian Gateaux is a rich dessert featuring layers of moist sponge cake soaked in coffee, filled with creamy mascarpone frosting, and adorned with chocolate shavings and nuts for a delightful finish.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/italian-gateaux.webp",
+        "thumb": "/uploads/products/italian-gateaux-thumb.webp",
+        "alt": "Italian Gateaux"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 17,
+    "totalSales": 168,
+    "createdAt": "2026-12-17T06:11:10.077Z",
+    "status": "published",
+    "wcId": 4667,
+    "featuredOrder": null
+  },
+  {
+    "name": "Blueberry Mango",
+    "slug": "blueberry-mango",
+    "shortDescription": "Blueberry Mango cake features moist layers infused with fresh blueberry and mango flavors, filled with creamy frosting, and topped with a vibrant berry-mango glaze and fresh fruit for a tropical delight.",
+    "description": "<p>Blueberry Mango cake features moist layers infused with fresh blueberry and mango flavors, filled with creamy frosting, and topped with a vibrant berry-mango glaze and fresh fruit for a tropical delight.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/blueberry-mango.webp",
+        "thumb": "/uploads/products/blueberry-mango-thumb.webp",
+        "alt": "Blueberry Mango"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 6,
+    "totalSales": 28,
+    "createdAt": "2026-12-17T06:10:10.077Z",
+    "status": "published",
+    "wcId": 4661,
+    "featuredOrder": null
+  },
+  {
+    "name": "Vanilla Supreme",
+    "slug": "vanilla-supreme",
+    "shortDescription": "Vanilla Supreme cake features rich, moist vanilla sponge layers filled with creamy vanilla frosting, adorned with delicate white chocolate curls and fresh berries for an elegant, delightful treat.",
+    "description": "<p>Vanilla Supreme cake features rich, moist vanilla sponge layers filled with creamy vanilla frosting, adorned with delicate white chocolate curls and fresh berries for an elegant, delightful treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/vanilla-supreme.webp",
+        "thumb": "/uploads/products/vanilla-supreme-thumb.webp",
+        "alt": "White Vanilla Supreme cake with marbled chocolate decorations on a cream plate"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 450,
+        "regularPrice": 450,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 500,
+        "regularPrice": 500,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 800,
+        "regularPrice": 800,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 900,
+        "regularPrice": 900,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 41,
+    "totalSales": 161,
+    "createdAt": "2026-12-17T06:09:10.077Z",
+    "status": "published",
+    "wcId": 4653,
+    "featuredOrder": null
+  },
+  {
+    "name": "Nepolitan Cake",
+    "slug": "nepolitan-cake",
+    "shortDescription": "Neapolitan cake features three distinct layers of chocolate, vanilla, and strawberry-flavored sponge, filled with creamy frosting between layers, and topped with colorful sprinkles for a delightful treat.",
+    "description": "<p>Neapolitan cake features three distinct layers of chocolate, vanilla, and strawberry-flavored sponge, filled with creamy frosting between layers, and topped with colorful sprinkles for a delightful treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/nepolitan-cake.webp",
+        "thumb": "/uploads/products/nepolitan-cake-thumb.webp",
+        "alt": "Nepolitan Cake"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 750,
+        "regularPrice": 750,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 800,
+        "regularPrice": 800,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1400,
+        "regularPrice": 1400,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1500,
+        "regularPrice": 1500,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 24,
+    "totalSales": 238,
+    "createdAt": "2026-12-17T06:08:10.077Z",
+    "status": "published",
+    "wcId": 4642,
+    "featuredOrder": null
+  },
+  {
+    "name": "Pistah",
+    "slug": "pistah",
+    "shortDescription": "Pistah cake features moist layers infused with rich pistachio flavor, filled with creamy pistachio frosting, and topped with crushed pistachios and a drizzle of white chocolate for a nutty treat.",
+    "description": "<p>Pistah cake features moist layers infused with rich pistachio flavor, filled with creamy pistachio frosting, and topped with crushed pistachios and a drizzle of white chocolate for a nutty treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/pistah.webp",
+        "thumb": "/uploads/products/pistah-thumb.webp",
+        "alt": "Pistah"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 28,
+    "totalSales": 203,
+    "createdAt": "2026-12-17T06:07:10.077Z",
+    "status": "published",
+    "wcId": 4633,
+    "featuredOrder": null
+  },
+  {
+    "name": "Gulkand",
+    "slug": "gulkand",
+    "shortDescription": "Jungle Gateaux is an exotic dessert featuring rich chocolate layers filled with tropical fruit cream, adorned with a mix of fresh fruits, chocolate drizzles, and vibrant decorations for a wild treat.",
+    "description": "<p>Gulkand cake features soft sponge layers infused with sweet rose petal preserve, layered with creamy frosting and gulkand filling, garnished with rose petals and nuts for a fragrant delight.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/gulkand.webp",
+        "thumb": "/uploads/products/gulkand-thumb.webp",
+        "alt": "Round pink Gulkand cake with chocolate squares on a cream plate"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 15,
+    "totalSales": 154,
+    "createdAt": "2026-12-17T06:06:10.077Z",
+    "status": "published",
+    "wcId": 4626,
+    "featuredOrder": null
+  },
+  {
+    "name": "Jungle Gateaux",
+    "slug": "jungle-gateaux",
+    "shortDescription": "Jungle Gateaux is an exotic dessert featuring rich chocolate layers filled with tropical fruit cream, adorned with a mix of fresh fruits, chocolate drizzles, and vibrant decorations for a wild treat.",
+    "description": "<p>Jungle Gateaux is an exotic dessert featuring rich chocolate layers filled with tropical fruit cream, adorned with a mix of fresh fruits, chocolate drizzles, and vibrant decorations for a wild treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/jungle-gateaux.webp",
+        "thumb": "/uploads/products/jungle-gateaux-thumb.webp",
+        "alt": "Jungle Gateaux"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 18,
+    "totalSales": 21,
+    "createdAt": "2026-12-17T06:05:10.077Z",
+    "status": "published",
+    "wcId": 4617,
+    "featuredOrder": null
+  },
+  {
+    "name": "Honey & Alomnd",
+    "slug": "honey-alomnd",
+    "shortDescription": "Honey & Almond cake features moist almond-flavored layers sweetened with natural honey, layered with creamy frosting, and topped with toasted almond slices for a delightful, nutty flavor.",
+    "description": "<p>Honey &amp; Almond cake features moist almond-flavored layers sweetened with natural honey, layered with creamy frosting, and topped with toasted almond slices for a delightful, nutty flavor.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/honey-alomnd.webp",
+        "thumb": "/uploads/products/honey-alomnd-thumb.webp",
+        "alt": "Honey & Alomnd"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 16,
+    "totalSales": 231,
+    "createdAt": "2026-12-17T06:04:10.077Z",
+    "status": "published",
+    "wcId": 4609,
+    "featuredOrder": null
+  },
+  {
+    "name": "Rasamalai",
+    "slug": "rasamalai",
+    "shortDescription": "Rasamalai cake features soft, spongy layers infused with rich milk and cardamom, layered with creamy rasamalai filling and topped with slivers of pistachios and rose petals for a delightful treat.",
+    "description": "<p>Rasamalai cake features soft, spongy layers infused with rich milk and cardamom, layered with creamy rasamalai filling and topped with slivers of pistachios and rose petals for a delightful treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/rasamalai.webp",
+        "thumb": "/uploads/products/rasamalai-thumb.webp",
+        "alt": "Rasamalai"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 750,
+        "regularPrice": 750,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 800,
+        "regularPrice": 800,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1400,
+        "regularPrice": 1400,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1500,
+        "regularPrice": 1500,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 31,
+    "totalSales": 287,
+    "createdAt": "2026-12-17T06:03:10.077Z",
+    "status": "published",
+    "wcId": 4601,
+    "featuredOrder": 7
+  },
+  {
+    "name": "Choco Butterscotch",
+    "slug": "choco-butterscotch",
+    "shortDescription": "Choco Butterscotch cake combines rich chocolate layers with creamy butterscotch filling, topped with smooth butterscotch frosting and crunchy toffee bits for a delightful flavor contrast.",
+    "description": "<p>Choco Butterscotch cake combines rich chocolate layers with creamy butterscotch filling, topped with smooth butterscotch frosting and crunchy toffee bits for a delightful flavor contrast.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/choco-butterscotch.webp",
+        "thumb": "/uploads/products/choco-butterscotch-thumb.webp",
+        "alt": "Choco Butterscotch"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 11,
+    "totalSales": 196,
+    "createdAt": "2026-12-17T06:02:10.077Z",
+    "status": "published",
+    "wcId": 4594,
+    "featuredOrder": null
+  },
+  {
+    "name": "Melbourne Chocolate",
+    "slug": "melbourne-chocolate",
+    "shortDescription": "Melbourne Chocolate cake is a decadent dessert featuring rich, moist chocolate layers filled with velvety chocolate ganache, topped with a smooth chocolate frosting and decorative curls.",
+    "description": "<p>Melbourne Chocolate cake is a decadent dessert featuring rich, moist chocolate layers filled with velvety chocolate ganache, topped with a smooth chocolate frosting and decorative curls.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/melbourne-chocolate.webp",
+        "thumb": "/uploads/products/melbourne-chocolate-thumb.webp",
+        "alt": "Melbourne Chocolate"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 23,
+    "totalSales": 112,
+    "createdAt": "2026-12-17T06:01:10.077Z",
+    "status": "published",
+    "wcId": 4589,
+    "featuredOrder": null
+  },
+  {
+    "name": "Berry Berry",
+    "slug": "berry-berry",
+    "shortDescription": "Berry Berry cake features moist layers filled with a mix of fresh berries, including strawberries, blueberries, and raspberries, topped with whipped cream and a berry compote for a fruity delight.",
+    "description": "<p>Berry Berry cake features moist layers filled with a mix of fresh berries, including strawberries, blueberries, and raspberries, topped with whipped cream and a berry compote for a fruity delight.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/berry-berry.webp",
+        "thumb": "/uploads/products/berry-berry-thumb.webp",
+        "alt": "Pink and purple Berry Berry cake with chocolate swirls on a cream plate"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 1,
+    "totalSales": 14,
+    "createdAt": "2026-12-17T06:00:10.077Z",
+    "status": "published",
+    "wcId": 4582,
+    "featuredOrder": null
+  },
+  {
+    "name": "Rosepetal",
+    "slug": "rosepetal",
+    "shortDescription": "Rose Petal cake features delicate layers of soft vanilla sponge infused with rose essence, filled with creamy rose-flavored frosting, and decorated with edible rose petals for a fragrant delight.",
+    "description": "<p>Rose Petal cake features delicate layers of soft vanilla sponge infused with rose essence, filled with creamy rose-flavored frosting, and decorated with edible rose petals for a fragrant delight.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/rosepetal.webp",
+        "thumb": "/uploads/products/rosepetal-thumb.webp",
+        "alt": "Rosepetal"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 480,
+        "regularPrice": 480,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 530,
+        "regularPrice": 530,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 900,
+        "regularPrice": 900,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1000,
+        "regularPrice": 1000,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 35,
+    "totalSales": 105,
+    "createdAt": "2026-12-17T05:59:10.077Z",
+    "status": "published",
+    "wcId": 4573,
+    "featuredOrder": null
+  },
+  {
+    "name": "Blueberry Whiteforest",
+    "slug": "blueberry-whiteforest",
+    "shortDescription": "Blueberry White Forest cake features soft vanilla sponge layers filled with luscious blueberry cream, topped with whipped cream, fresh blueberries, and white chocolate shavings for a delightful treat.",
+    "description": "<p>Blueberry White Forest cake features soft vanilla sponge layers filled with luscious blueberry cream, topped with whipped cream, fresh blueberries, and white chocolate shavings for a delightful treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/blueberry-whiteforest.webp",
+        "thumb": "/uploads/products/blueberry-whiteforest-thumb.webp",
+        "alt": "Blueberry Whiteforest"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 7,
+    "totalSales": 189,
+    "createdAt": "2026-12-17T05:58:10.077Z",
+    "status": "published",
+    "wcId": 4566,
+    "featuredOrder": null
+  },
+  {
+    "name": "Blueberry",
+    "slug": "blueberry",
+    "shortDescription": "Blueberry cake features moist, fluffy layers infused with fresh blueberry flavor, filled with blueberry compote and creamy frosting, and topped with blueberries for a delightful treat.",
+    "description": "<p>Blueberry cake features moist, fluffy layers infused with fresh blueberry flavor, filled with blueberry compote and creamy frosting, and topped with blueberries for a delightful treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/blueberry.webp",
+        "thumb": "/uploads/products/blueberry-thumb.webp",
+        "alt": "Blueberry"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 5,
+    "totalSales": 98,
+    "createdAt": "2026-12-17T05:57:10.077Z",
+    "status": "published",
+    "wcId": 4561,
+    "featuredOrder": null
+  },
+  {
+    "name": "Pineapple Whiteforest",
+    "slug": "pineapple-whiteforest",
+    "shortDescription": "Pineapple White Forest cake features light vanilla sponge layers filled with creamy pineapple filling, topped with whipped cream, fresh pineapple chunks, and white chocolate shavings.",
+    "description": "<p>Pineapple White Forest cake features light vanilla sponge layers filled with creamy pineapple filling, topped with whipped cream, fresh pineapple chunks, and white chocolate shavings.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/pineapple-whiteforest.webp",
+        "thumb": "/uploads/products/pineapple-whiteforest-thumb.webp",
+        "alt": "Pineapple Whiteforest"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 27,
+    "totalSales": 91,
+    "createdAt": "2026-12-17T05:56:10.077Z",
+    "status": "published",
+    "wcId": 4555,
+    "featuredOrder": null
+  },
+  {
+    "name": "Mango White Forest",
+    "slug": "mango-white-forest",
+    "shortDescription": "Mango White Forest cake features soft vanilla sponge layers filled with luscious mango cream, topped with whipped cream, fresh mango slices, and white chocolate shavings.",
+    "description": "<p>Mango White Forest cake features soft vanilla sponge layers filled with luscious mango cream, topped with whipped cream, fresh mango slices, and white chocolate shavings.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/mango-white-forest.webp",
+        "thumb": "/uploads/products/mango-white-forest-thumb.webp",
+        "alt": "Mango White Forest"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 21,
+    "totalSales": 266,
+    "createdAt": "2026-12-17T05:55:10.077Z",
+    "status": "published",
+    "wcId": 4548,
+    "featuredOrder": 6
+  },
+  {
+    "name": "Blackcurrant White Forest",
+    "slug": "blackcurrant-white-forest",
+    "shortDescription": "Black Currant White Forest cake features fluffy vanilla layers filled with tangy black currant cream, topped with whipped cream, black currants, and white chocolate shavings.",
+    "description": "<p>Black Currant White Forest cake features fluffy vanilla layers filled with tangy black currant cream, topped with whipped cream, black currants, and white chocolate shavings.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/blackcurrant-white-forest.webp",
+        "thumb": "/uploads/products/blackcurrant-white-forest-thumb.webp",
+        "alt": "Blackcurrant White Forest"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 4,
+    "totalSales": 147,
+    "createdAt": "2026-12-17T05:54:10.077Z",
+    "status": "published",
+    "wcId": 4540,
+    "featuredOrder": null
+  },
+  {
+    "name": "Strawberry Whiteforest",
+    "slug": "strawberry-whiteforest",
+    "shortDescription": "Strawberry White Forest cake is a light vanilla sponge layered with whipped cream and fresh strawberries, topped with white chocolate shavings and a drizzle of strawberry sauce.",
+    "description": "<p>Strawberry White Forest cake is a light vanilla sponge layered with whipped cream and fresh strawberries, topped with white chocolate shavings and a drizzle of strawberry sauce.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/strawberry-whiteforest.webp",
+        "thumb": "/uploads/products/strawberry-whiteforest-thumb.webp",
+        "alt": "Strawberry Whiteforest"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 700,
+        "regularPrice": 700,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1300,
+        "regularPrice": 1300,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 37,
+    "totalSales": 84,
+    "createdAt": "2026-12-17T05:53:10.077Z",
+    "status": "published",
+    "wcId": 4529,
+    "featuredOrder": null
+  },
+  {
+    "name": "Pineapple",
+    "slug": "pineapple",
+    "shortDescription": "Pineapple cake is a moist, tropical treat made with fluffy sponge layers infused with pineapple flavor, filled with fresh pineapple pieces, and topped with creamy frosting and pineapple slices.",
+    "description": "<p>Pineapple cake is a moist, tropical treat made with fluffy sponge layers infused with pineapple flavor, filled with fresh pineapple pieces, and topped with creamy frosting and pineapple slices.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/pineapple.webp",
+        "thumb": "/uploads/products/pineapple-thumb.webp",
+        "alt": "Pineapple"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 480,
+        "regularPrice": 480,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 530,
+        "regularPrice": 530,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 900,
+        "regularPrice": 900,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1000,
+        "regularPrice": 1000,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 26,
+    "totalSales": 140,
+    "createdAt": "2026-12-17T05:52:10.077Z",
+    "status": "published",
+    "wcId": 4518,
+    "featuredOrder": null
+  },
+  {
+    "name": "Butterscotch",
+    "slug": "butterscotch",
+    "shortDescription": "Butterscotch cake features soft layers of vanilla sponge infused with rich butterscotch flavor, layered with creamy butterscotch frosting and topped with caramel drizzle and nuts.",
+    "description": "<p>Butterscotch cake features soft layers of vanilla sponge infused with rich butterscotch flavor, layered with creamy butterscotch frosting and topped with caramel drizzle and nuts.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/butterscotch.webp",
+        "thumb": "/uploads/products/butterscotch-thumb.webp",
+        "alt": "Butterscotch"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 550,
+        "regularPrice": 550,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1000,
+        "regularPrice": 1000,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 8,
+    "totalSales": 294,
+    "createdAt": "2026-12-17T05:51:10.077Z",
+    "status": "published",
+    "wcId": 4511,
+    "featuredOrder": 5
+  },
+  {
+    "name": "Strawberry",
+    "slug": "strawberry",
+    "shortDescription": "Strawberry cake is a light, fluffy dessert made with moist strawberry-flavored sponge layers, filled with fresh strawberries and whipped cream, topped with strawberry frosting.",
+    "description": "<p>Strawberry cake is a light, fluffy dessert made with moist strawberry-flavored sponge layers, filled with fresh strawberries and whipped cream, topped with strawberry frosting.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/strawberry.webp",
+        "thumb": "/uploads/products/strawberry-thumb.webp",
+        "alt": "Strawberry"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 480,
+        "regularPrice": 480,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 530,
+        "regularPrice": 530,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 900,
+        "regularPrice": 900,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1000,
+        "regularPrice": 1000,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 36,
+    "totalSales": 7,
+    "createdAt": "2026-12-17T05:50:10.077Z",
+    "status": "published",
+    "wcId": 4504,
+    "featuredOrder": null
+  },
+  {
+    "name": "Black Currant",
+    "slug": "black-currant",
+    "shortDescription": "Black Currant cake features moist sponge layers infused with black currant flavor, filled with tangy black currant cream, and topped with fresh black currants and whipped cream.",
+    "description": "<p>Black Currant cake features moist sponge layers infused with black currant flavor, filled with tangy black currant cream, and topped with fresh black currants and whipped cream.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/black-currant.webp",
+        "thumb": "/uploads/products/black-currant-thumb.webp",
+        "alt": "Black Currant"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 480,
+        "regularPrice": 480,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 530,
+        "regularPrice": 530,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 900,
+        "regularPrice": 900,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1000,
+        "regularPrice": 1000,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 2,
+    "totalSales": 133,
+    "createdAt": "2026-12-17T05:49:10.077Z",
+    "status": "published",
+    "wcId": 4495,
+    "featuredOrder": null
+  },
+  {
+    "name": "Caramel Gateaux",
+    "slug": "caramel-gateaux",
+    "shortDescription": "Caramel Gateaux is a rich, layered cake with soft sponge, smooth caramel cream filling, and a glossy caramel glaze, topped with caramel shards for a sweet, elegant treat.",
+    "description": "<p>Caramel Gateaux is a rich, layered cake with soft sponge, smooth caramel cream filling, and a glossy caramel glaze, topped with caramel shards for a sweet, elegant treat.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/caramel-gateaux.webp",
+        "thumb": "/uploads/products/caramel-gateaux-thumb.webp",
+        "alt": "Caramel Gateaux"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 9,
+    "totalSales": 259,
+    "createdAt": "2026-12-17T05:48:10.077Z",
+    "status": "published",
+    "wcId": 4489,
+    "featuredOrder": 4
+  },
+  {
+    "name": "Red Velvet",
+    "slug": "red-velvet",
+    "shortDescription": "This eggless Red Velvet cake features moist, red-hued sponge layers with a hint of cocoa, filled and frosted with creamy, tangy cream cheese frosting, offering a rich, velvety taste.",
+    "description": "<p>This eggless Red Velvet cake features moist, red-hued sponge layers with a hint of cocoa, filled and frosted with creamy, tangy cream cheese frosting, offering a rich, velvety taste.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/red-velvet.webp",
+        "thumb": "/uploads/products/red-velvet-thumb.webp",
+        "alt": "Red Velvet"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 33,
+    "totalSales": 252,
+    "createdAt": "2026-12-17T05:47:10.077Z",
+    "status": "published",
+    "wcId": 4476,
+    "featuredOrder": null
+  },
+  {
+    "name": "Crunchy Chocolate",
+    "slug": "crunchy-chocolate",
+    "shortDescription": "Crunchy Chocolate cake combines layers of rich chocolate sponge with creamy chocolate filling and a crispy, crunchy layer, topped with chocolate ganache and crisp bites.",
+    "description": "<p>Crunchy Chocolate cake combines layers of rich chocolate sponge with creamy chocolate filling and a crispy, crunchy layer, topped with chocolate ganache and crisp bites.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/crunchy-chocolate.webp",
+        "thumb": "/uploads/products/crunchy-chocolate-thumb.webp",
+        "alt": "Crunchy Chocolate"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 0,
+    "totalSales": 301,
+    "createdAt": "2026-12-17T05:46:10.077Z",
+    "status": "published",
+    "wcId": 4459,
+    "featuredOrder": 3
+  },
+  {
+    "name": "Creamy Truffle",
+    "slug": "creamy-truffle",
+    "shortDescription": "Creamy Truffle cake features rich, moist chocolate layers filled with silky chocolate ganache, covered in a smooth truffle frosting, and topped with chocolate curls.",
+    "description": "<p>Creamy Truffle cake features rich, moist chocolate layers filled with silky chocolate ganache, covered in a smooth truffle frosting, and topped with chocolate curls.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/creamy-truffle.webp",
+        "thumb": "/uploads/products/creamy-truffle-thumb.webp",
+        "alt": "Creamy Truffle"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 550,
+        "regularPrice": 550,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1000,
+        "regularPrice": 1000,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 14,
+    "totalSales": 308,
+    "createdAt": "2026-12-17T05:45:10.077Z",
+    "status": "published",
+    "wcId": 4450,
+    "featuredOrder": 2
+  },
+  {
+    "name": "White Forest",
+    "slug": "white-forest",
+    "shortDescription": "White Forest cake is a light vanilla sponge layered with whipped cream and cherries, topped with white chocolate shavings and cherries, offering a sweet and creamy taste.",
+    "description": "<p>White Forest cake is a light vanilla sponge layered with whipped cream and cherries, topped with white chocolate shavings and cherries, offering a sweet and creamy taste.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/white-forest.webp",
+        "thumb": "/uploads/products/white-forest-thumb.webp",
+        "alt": "White Forest"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      },
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 600,
+        "regularPrice": 600,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Egg"
+        },
+        "price": 1100,
+        "regularPrice": 1100,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "500 gm",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 650,
+        "regularPrice": 650,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Weight": "1 kg",
+          "Egg/Eggless": "Eggless"
+        },
+        "price": 1200,
+        "regularPrice": 1200,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 43,
+    "totalSales": 224,
+    "createdAt": "2026-12-17T05:44:10.077Z",
+    "status": "published",
+    "wcId": 4441,
+    "featuredOrder": 1
+  },
+  {
+    "name": "Black Forest",
+    "slug": "black-forest",
+    "shortDescription": "Black Forest cake is a rich chocolate sponge layered with whipped cream and cherries,topped with chocolate shavings and cherries.",
+    "description": "<p>Black Forest cake is a rich chocolate sponge layered with whipped cream and cherries,topped with chocolate shavings and cherries.</p>",
+    "images": [
+      {
+        "url": "/uploads/products/black-forest.webp",
+        "thumb": "/uploads/products/black-forest-thumb.webp",
+        "alt": "Black Forest"
+      }
+    ],
+    "categories": [
+      "4-hrs-delivery"
+    ],
+    "attributes": [
+      {
+        "name": "Egg/Eggless",
+        "options": [
+          "Egg",
+          "Eggless"
+        ]
+      },
+      {
+        "name": "Weight",
+        "options": [
+          "500 gm",
+          "1 kg"
+        ]
+      }
+    ],
+    "variations": [
+      {
+        "attributes": {
+          "Egg/Eggless": "Egg",
+          "Weight": "500 gm"
+        },
+        "price": 480,
+        "regularPrice": 480,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Egg/Eggless": "Egg",
+          "Weight": "1 kg"
+        },
+        "price": 900,
+        "regularPrice": 900,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Egg/Eggless": "Eggless",
+          "Weight": "500 gm"
+        },
+        "price": 530,
+        "regularPrice": 530,
+        "sku": "",
+        "inStock": true
+      },
+      {
+        "attributes": {
+          "Egg/Eggless": "Eggless",
+          "Weight": "1 kg"
+        },
+        "price": 1000,
+        "regularPrice": 1000,
+        "sku": "",
+        "inStock": true
+      }
+    ],
+    "menuOrder": 3,
+    "totalSales": 280,
+    "createdAt": "2026-12-17T05:43:10.077Z",
+    "status": "published",
+    "wcId": 4431,
+    "featuredOrder": 0
+  }
+]
