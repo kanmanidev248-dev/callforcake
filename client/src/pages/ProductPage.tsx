@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import toast from 'react-hot-toast';
-import { ZoomIn, X, Clock, Store, Sparkles } from 'lucide-react';
+import { ZoomIn, X, Clock, Store, Sparkles, ShoppingBag, Zap } from 'lucide-react';
 import api, { assetUrl } from '../services/api';
 import type { Product, Variation } from '../types';
 import { useCart } from '../context/CartContext';
@@ -204,8 +204,8 @@ const ProductPage = () => {
               </div>
             ))}
             {isVariable && Object.values(selected).some(Boolean) && (
-              <button type="button" className="reset-variations" onClick={() => setSelected({})}>
-                Clear
+              <button type="button" className="reset-variations" onClick={() => setSelected({})} aria-label="Clear selection" title="Clear selection">
+                <X size={16} strokeWidth={2} aria-hidden />
               </button>
             )}
             {isVariable && allChosen && !variation && <p className="variation-unavailable">Sorry, this product is unavailable. Please choose a different combination.</p>}
@@ -214,11 +214,13 @@ const ProductPage = () => {
             <div className="add-to-cart-row">
               <QuantityInput value={qty} onChange={setQty} label={`${product.name} quantity`} />
               <button type="submit" className={`btn${canAdd ? '' : ' disabled'}`} aria-disabled={!canAdd}>
-                Add to cart
+                <ShoppingBag size={16} strokeWidth={1.9} aria-hidden />
+                <span>Add to cart</span>
               </button>
             </div>
             <button type="button" className="btn btn-outline buy-now" onClick={() => addToCart(true)} aria-disabled={!canAdd}>
-              Buy now
+              <Zap size={16} strokeWidth={1.9} aria-hidden />
+              <span>Buy now</span>
             </button>
           </form>
 

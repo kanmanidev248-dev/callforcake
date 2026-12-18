@@ -1970,18 +1970,28 @@ p {
   text-decoration: line-through;
   cursor: not-allowed;
 }
+/* "Clear selection": a round ✕ under the swatches */
 .reset-variations {
-  margin: -12px 0 8px 144px;
-  padding: 6px 0;
-  border: 0;
-  background: none;
-  font-size: 12px;
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
-  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin: -6px 0 10px 144px;
+  padding: 0;
+  border: 1px solid rgba(239, 115, 152, 0.45);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--gold-text);
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
 .reset-variations:hover {
-  color: var(--pink);
+  background: var(--pink);
+  border-color: var(--pink);
+  color: #fff;
+}
+.reset-variations svg {
+  display: block;
 }
 .variation-unavailable {
   color: var(--error);
@@ -3823,6 +3833,7 @@ p {
   }
   .hero-bullets {
     position: static;
+    align-self: center;
     transform: none;
     margin-top: 6px;
   }
@@ -4298,7 +4309,10 @@ html {
     width: 36px;
   }
   .add-to-cart-row .btn {
-    letter-spacing: 0.08em;
+    gap: 6px;
+    padding-left: 8px;
+    padding-right: 8px;
+    letter-spacing: 0.06em;
   }
   .product-card-badge {
     max-width: calc(100% - 4px);
@@ -4405,5 +4419,15 @@ html {
   .back-to-top {
     right: 14px;
     bottom: calc(60px + 14px + env(safe-area-inset-bottom));
+  }
+}
+
+/* About page on phones: body copy justified, starting flush left */
+@media (max-width: 767px) {
+  .about-text .rich-text p {
+    text-align: justify;
+    text-align-last: start;
+    -webkit-hyphens: auto;
+    hyphens: auto;
   }
 }
