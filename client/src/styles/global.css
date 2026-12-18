@@ -4095,3 +4095,151 @@ p {
     scroll-behavior: auto !important;
   }
 }
+
+/* ── Phone polish ───────────────────────────────────────────
+   Phones often run a larger system text size, so these rules avoid
+   layouts that only work when a label just fits on one line. */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+@media (max-width: 767px) {
+  /* Announcement: two lines instead of three */
+  .top-bar {
+    font-size: 11px;
+    line-height: 1.45;
+  }
+  .top-bar-message {
+    letter-spacing: 0.02em;
+  }
+
+  /* Paired calls to action share the row; if they wrap, each becomes a
+     full-width button of equal size instead of two ragged pills */
+  .hero-actions > .btn,
+  .about-actions > .btn {
+    flex: 1 1 auto;
+    margin: 0;
+    padding-left: 18px;
+    padding-right: 18px;
+    letter-spacing: 0.12em;
+  }
+  .hero-actions {
+    align-self: stretch;
+  }
+  .hero-kicker-line {
+    letter-spacing: 0.12em;
+  }
+
+  /* Product purchase box: quantity + Add to cart on one row at equal
+     height, Buy now exactly as wide as that row */
+  .add-to-cart-row {
+    flex-wrap: nowrap;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .add-to-cart-row .quantity {
+    flex: none;
+    height: 48px;
+  }
+  .add-to-cart-row .btn {
+    flex: 1 1 auto;
+    min-width: 0;
+    min-height: 48px;
+    margin: 0;
+    padding-left: 12px;
+    padding-right: 12px;
+    white-space: normal;
+  }
+  .buy-now {
+    display: flex;
+    width: 100%;
+    min-height: 48px;
+    margin: 12px 0 0;
+  }
+
+  /* Category and sort pills: one swipeable row each instead of uneven
+     wrapped rows; the row runs to the screen edges */
+  .shop-categories,
+  .sort-radios {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    margin-left: -16px;
+    margin-right: -16px;
+    padding-left: 16px;
+    padding-right: 16px;
+    scrollbar-width: none;
+    scroll-padding-left: 16px;
+    scroll-snap-type: x proximity;
+  }
+  .shop-categories::-webkit-scrollbar,
+  .sort-radios::-webkit-scrollbar {
+    display: none;
+  }
+  .shop-categories {
+    padding-top: 4px;
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+  }
+  .sort-radios {
+    flex: 0 0 calc(100% + 32px);
+    min-width: 0;
+    padding-top: 4px;
+    padding-bottom: 4px;
+  }
+  .shop-categories a,
+  .sort-radios > * {
+    flex: none;
+    white-space: nowrap;
+    scroll-snap-align: start;
+  }
+  /* keeps the row's end padding when scrolled fully right */
+  .shop-categories::after,
+  .sort-radios::after {
+    content: '';
+    flex: none;
+    width: 12px;
+  }
+  /* fade at the right edge hints that the row scrolls */
+  .shop-categories,
+  .sort-radios {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+  }
+
+  /* Product cards: badge fits the image; the action label stays on one
+     line when it can, and wraps cleanly (centred, no stray arrow) when not */
+  .product-card-badge {
+    max-width: calc(100% - 8px);
+    padding: 3px 8px;
+    letter-spacing: 0.04em;
+  }
+  .product-card-action {
+    padding: 9px 6px;
+    letter-spacing: 0.08em;
+    text-align: center;
+  }
+  .product-card-action svg {
+    display: none;
+  }
+}
+/* Smallest phones (320–374px) */
+@media (max-width: 374px) {
+  .add-to-cart-row .quantity button {
+    width: 32px;
+  }
+  .add-to-cart-row .quantity input {
+    width: 36px;
+  }
+  .add-to-cart-row .btn {
+    letter-spacing: 0.08em;
+  }
+  .product-card-badge {
+    max-width: calc(100% - 4px);
+    padding: 3px 6px;
+    letter-spacing: 0.02em;
+  }
+  .cart-form {
+    padding: 18px;
+  }
+}
