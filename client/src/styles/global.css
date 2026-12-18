@@ -4386,25 +4386,17 @@ html {
     border-radius: 0 0 3px 3px;
     background: var(--pink);
   }
-  .tab-bar-icon {
-    position: relative;
-    display: inline-flex;
+  /* Header on phones: the tab bar is the navigation, so the ☰ button and
+     its dropdown go; the logo moves left, cart/account/search stay right */
+  .header-inner {
+    grid-template-columns: auto 1fr;
   }
-  .tab-bar-badge {
-    position: absolute;
-    top: -6px;
-    left: 14px;
-    min-width: 18px;
-    height: 18px;
-    padding: 0 5px;
-    border-radius: 9px;
-    background: var(--pink);
-    color: #fff;
-    font-size: 11px;
-    font-weight: 700;
-    line-height: 18px;
-    text-align: center;
-    letter-spacing: 0;
+  .header-left,
+  .mobile-nav {
+    display: none;
+  }
+  .header-logo {
+    justify-self: start;
   }
   /* keep the end of the page and the back-to-top button clear of the bar */
   .site-footer {
